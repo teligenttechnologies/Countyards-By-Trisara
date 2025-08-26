@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>THE COURTYARDS BY TRISARA</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    .faq-answer { display: none; }
+    .faq-item.active .faq-answer { display: block; }
+  </style>
+</head>
+<body class="font-sans text-gray-900">
+
+  <!-- Navbar -->
+  <nav class="fixed w-full bg-white bg-opacity-70 backdrop-blur-md shadow-md z-50">
+    <div class="max-w-7xl mx-auto flex items-center p-4">
+      <h1 class="text-xl font-bold text-center">THE COURTYARDS BY TRISARA</h1>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section id="hero" class="h-screen bg-cover bg-center flex items-center justify-center text-white" style="background-image:url('data:image/jpeg;base64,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');">
+    <div class="bg-black bg-opacity-50 p-10 rounded-xl text-center">
+      <h2 class="text-4xl md:text-6xl font-bold">The Courtyards by Trisara</h2>
+      <p class="mt-4 text-lg">Elegant Courtyard Residences in Gurugram</p>
+    </div>
+  </section>
+
+  <!-- Local Expertise -->
+  <section id="expertise" class="max-w-6xl mx-auto py-16 px-4 text-center">
+    <h2 class="text-3xl font-bold mb-6">Project Overview</h2>
+    <p class="text-gray-600">The Courtyards by Trisara is a premium residential project located on Sohna Road, Gurugram, featuring meticulously designed courtyard-style apartments. Spread across approximately 6 acres, the project includes 2, 3, and 4 BHK apartments with modern architecture, landscaped gardens, and multiple amenities. The township offers an exquisite clubhouse, swimming pools, gymnasium, kids play areas, jogging & cycling tracks, meditation zones, multipurpose halls, and 24/7 security. With emphasis on open spaces, greenery, and natural light, it delivers a serene and luxurious lifestyle for families seeking elegance and comfort.</p>
+  </section>
+
+  <!-- FAQ Section -->
+  <section class="grid md:grid-cols-2 gap-10 max-w-6xl mx-auto py-16 px-4 items-center">
+    <div class="faq-item border-b py-4 cursor-pointer">
+      <h3 class="font-medium flex justify-between items-center"> What apartment types are available? <span>+</span> </h3>
+      <p class="faq-answer mt-2 text-gray-600">2 BHK, 3 BHK, and 4 BHK courtyard-style apartments with premium layouts and finishes.</p>
+    </div>
+    <div class="faq-item border-b py-4 cursor-pointer">
+      <h3 class="font-medium flex justify-between items-center"> What amenities does The Courtyards offer? <span>+</span> </h3>
+      <p class="faq-answer mt-2 text-gray-600">Clubhouse, swimming pools, gymnasium, kids play areas, landscaped gardens, jogging & cycling tracks, meditation zones, and multipurpose halls.</p>
+    </div>
+    <div class="faq-item border-b py-4 cursor-pointer">
+      <h3 class="font-medium flex justify-between items-center"> Is the project RERA approved? <span>+</span> </h3>
+      <p class="faq-answer mt-2 text-gray-600">Yes, RERA registration details are available on the Trisara website.</p>
+    </div>
+    <div class="faq-item border-b py-4 cursor-pointer">
+      <h3 class="font-medium flex justify-between items-center"> Connectivity details? <span>+</span> </h3>
+      <p class="faq-answer mt-2 text-gray-600">Well-connected via Sohna Road, Golf Course Extension Road, and near schools, hospitals, and retail hubs in Gurugram.</p>
+    </div>
+  </section>
+
+  <!-- Apartments Scrollable Cards -->
+  <section class="py-16 px-4 bg-gray-50">
+    <div class="max-w-6xl mx-auto">
+      <h2 class="text-3xl font-bold mb-6 text-center">THE COURTYARDS APARTMENTS</h2>
+      <div class="flex gap-6 overflow-x-auto pb-4">
+        <a href="#" class="min-w-[350px] bg-white rounded-xl shadow p-4">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQi4Do6OGcI2q6pwtp5uUn5ylA6rMi4qegcdQ&s" class="rounded-xl mb-2" alt="2 BHK">
+          <h4 class="font-bold">2 BHK</h4>
+          <p class="text-gray-600 text-sm">Approx. 1000 sq ft, price ₹65–75 Lakh</p>
+        </a>
+        <a href="#" class="min-w-[350px] bg-white rounded-xl shadow p-4">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQxHN8VpdhqQ-oCXlVd8YuwB7aqRvHvFFn9xA&s" class="rounded-xl mb-2" alt="3 BHK">
+          <h4 class="font-bold">3 BHK</h4>
+          <p class="text-gray-600 text-sm">Approx. 1400 sq ft, price ₹95 Lakh–1.1 Cr</p>
+        </a>
+        <a href="#" class="min-w-[350px] bg-white rounded-xl shadow p-4">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS1oxFG9Mu0DpC5PUWokp1tpqXBjdJIv6tvcg&s" class="rounded-xl mb-2" alt="4 BHK">
+          <h4 class="font-bold">4 BHK</h4>
+          <p class="text-gray-600 text-sm">Approx. 1800 sq ft, price ₹1.5–1.8 Cr</p>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-black text-white py-16">
+    <div class="max-w-6xl mx-auto px-4 grid md:grid-cols-3 gap-8">
+      <div>
+        <h3 class="font-bold text-lg mb-4">Contact</h3>
+        <p>Trisara India</p>
+        <p>Sohna Road, Gurugram</p>
+        <p>Email: info@trisaraindia.com</p>
+        <p>Phone: +91 124 412 5678</p>
+      </div>
+      <div>
+        <h3 class="font-bold text-lg mb-4">Quick Links</h3>
+        <ul class="space-y-2">
+          <li><a href="#hero" class="hover:underline">Home</a></li>
+          <li><a href="#expertise" class="hover:underline">Overview</a></li>
+          <li><a href="#properties" class="hover:underline">Apartments</a></li>
+          <li><a href="#lifestyle" class="hover:underline">Lifestyle</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3 class="font-bold text-lg mb-4">Be in the Know</h3>
+        <p class="text-gray-400 mb-2">Subscribe for latest updates on The Courtyards.</p>
+        <form class="flex gap-2">
+          <input type="email" placeholder="Enter your email" class="p-2 rounded-lg border w-full text-black">
+          <button class="bg-white text-black px-4 py-2 rounded-lg">Subscribe</button>
+        </form>
+      </div>
+    </div>
+    <div class="text-center text-gray-500 mt-10">
+      <p>&copy; 2025 Trisara India. All Rights Reserved.</p>
+    </div>
+  </footer>
+
+  <script>
+    // FAQ Toggle
+    document.querySelectorAll('.faq-item').forEach(item => {
+      item.addEventListener('click', () => {
+        item.classList.toggle('active');
+      });
+    });
+  </script>
+
+</body>
+</html>
+
